@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+   "compilerOptions": {
+    "jsx": "react-jsx", // or "react" for React 17 or older
+    "module": "esnext",
+    "target": "es6",
+    "lib": ["dom", "esnext"],
+    "types": ["react", "react-dom"]
+  }
+}
